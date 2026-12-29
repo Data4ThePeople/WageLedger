@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What jobs pay in the U.S. and 393 metro areas</title>
+<meta name="description" content="Employment, hourly and annual median pay, and the pay range for 830 occupations, nationally and in 393 metro areas. BLS, May 2025.">
+<style>
+/* ==== d4tp_chart.css (pasted from ~/.claude/d4tp-process; do not edit here) ==== */
+/*__D4CSS__*/
+/* ==== this page ==== */
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 10px; --wide: #cfe1f3; --mid: #6fa5d6; --line: #052a4e; }
+.page-only { display: none; }
+html:not(.embed) .page-only { display: block; }
+.caption { margin: 2px 0 0; font-size: 14px; font-style: italic; color: var(--d4-text-muted); }
+.controls { display: grid; grid-template-columns: 1.25fr 1fr 1fr auto; gap: 8px 12px; align-items: end; font-size: 15px; }
+.field { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.field > label { font-size: 13px; color: var(--d4-text-muted); }
+.wrap input, .wrap select.d4-menu { width: 100%; height: 36px; min-width: 0; font: inherit; font-size: 15px; color: var(--d4-text); background: #fff; border: 1px solid var(--d4-border-strong); border-radius: var(--d4-radius); padding: 0 10px; }
+.wrap select.d4-menu { padding-right: 4px; text-overflow: ellipsis; }
+.wrap input::placeholder { color: var(--d4-text-muted); opacity: 1; }
+.wrap input[type=search]::-webkit-search-cancel-button { display: none; }
+.sortfield { display: none; }
+.combo { position: relative; }
+.combo.picked input { padding-right: 44px; }
+.clear { position: absolute; right: 1px; top: 1px; width: 40px; height: 34px; border: 0; background: #fff; color: var(--d4-text-muted); font: 600 15px var(--d4-font-body); cursor: pointer; display: none; }
+.combo.picked .clear { display: block; }
+.list { position: absolute; z-index: 8; left: 0; right: 0; top: 100%; margin: 2px 0 0; padding: 0; list-style: none; max-height: 300px; overflow: auto; overscroll-behavior: contain; background: #fff; border: 1px solid var(--d4-border-strong); border-radius: var(--d4-radius); }
+.list li { padding: 7px 10px; cursor: pointer; line-height: 1.35; }
+.list li[aria-selected=true] { font-weight: 600; color: var(--d4-accent); }
+.list li.at, .list li:hover { background: var(--d4-accent-subtle); }
+.list mark { background: none; color: var(--d4-accent); font-weight: 700; }
+.list .none { color: var(--d4-text-muted); cursor: default; background: none; }
+.place { margin: 0; font-size: 15px; line-height: 1.4; }
+.place span { color: var(--d4-text-muted); } .place span b { color: var(--d4-text); }
+.stats { display: grid; grid-template-columns: auto auto auto 1.4fr; gap: 6px 28px; margin: 0; padding: 8px 0; border-top: 1px solid var(--d4-grid); border-bottom: 1px solid var(--d4-grid); }
+.stats div { min-width: 0; display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.stats dt { white-space: nowrap; font-size: 13px; line-height: 1.35; color: var(--d4-text-muted); }
+.stats dd { margin: 0; font-size: 19px; line-height: 1.3; font-weight: 700; }
+#s-top { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.box { position: relative; }
+.wrap table { table-layout: fixed; font-size: 15px; }
+.wrap th, .wrap td { padding: 0 10px 0 0; }
+.wrap th:last-child, .wrap td:last-child { padding-right: 0; }
+.wrap thead tr { height: 40px; }
+.wrap tbody tr { height: var(--rh, 46px); cursor: pointer; }
+.wrap tbody tr.on { background: var(--d4-accent-subtle); }
+.wrap th { white-space: normal; text-align: right; font-weight: 600; vertical-align: middle; }
+.wrap th:last-child, .wrap td:last-child { text-align: left; }
+.c-job { width: 35%; } .c-emp { width: 12%; } .c-hr { width: 13%; } .c-yr { width: 13%; }
+.h { max-width: 100%; text-align: inherit; line-height: 1.2; min-height: 32px; padding: 0; border: 0; background: none; color: var(--d4-text); font: 600 14px var(--d4-font-body); cursor: pointer; }
+.h[data-dir="-1"]::after { content: " ↓"; } .h[data-dir="1"]::after { content: " ↑"; }
+.h[data-dir] { color: var(--d4-accent); }
+.h + .h { margin-left: 16px; } .c-job { white-space: nowrap !important; }
+.job { overflow: hidden; }
+.job b, .job small { display: block; overflow: hidden; white-space: nowrap; line-height: 1.35; }
+.job b { font-weight: 600; } .job b.two { white-space: normal; line-height: 1.25; } .job small { font-size: 13px; color: var(--d4-text-muted); }
+.yr { font-weight: 700; }
+.na { color: var(--d4-text-muted); font-weight: 400; }
+.bar { position: relative; display: block; width: 100%; height: 36px; padding: 0; border: 0; background: none; cursor: pointer; font: 12px/1 var(--d4-font-body); color: var(--d4-text-muted); text-align: left; }
+.bar i { position: absolute; top: 6px; height: 12px; }
+.bar .w { background: var(--wide); } .bar .m { background: var(--mid); }
+.bar .o { background: repeating-linear-gradient(90deg, var(--wide) 0 5px, #fff 5px 9px); }
+.bar .l { top: 3px; height: 18px; width: 3px; margin-left: -1.5px; background: var(--line); }
+.bar span { position: absolute; top: 23px; left: 0; white-space: nowrap; } .bar .ends { left: clamp(62px, var(--at), calc(100% - 62px)); transform: translateX(-50%); }
+.key { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; margin: 0; font-size: 13px; color: var(--d4-text-muted); }
+.key svg { vertical-align: -3px; margin-right: 6px; }
+.cards { display: none; margin: 0; padding: 0; list-style: none; }
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; }
+.pager .d4-button { font-size: 15px; }
+.pager .d4-button:disabled { color: var(--d4-text-muted); font-weight: 400; cursor: default; text-decoration: none; }
+@container (min-width: 700px) { .key .small, .place .small { display: none; } }
+@container (max-width: 859px) { .c-job { width: 36%; } .c-emp { width: 13%; } .c-hr { width: 12%; } .c-yr { width: 13%; } }
+.d4-tooltip { width: 270px; max-width: 270px; }
+.d4-tooltip table { font-size: 14px; } .d4-tooltip td { padding: 1px 0; border: 0; white-space: normal; }
+.d4-tooltip tr { height: auto !important; } .d4-tooltip .med td { font-weight: 700; color: var(--d4-s1-text); }
+.d4-tooltip td:last-child { text-align: right !important; }
+.empty { margin: 0; padding: 24px 0; color: var(--d4-text-muted); }
+.d4-footer { border-top: 1px solid var(--d4-grid); padding-top: 6px; }
+html.embed, html.embed body { height: 100%; overflow: hidden; }
+html.embed .wrap { height: 100%; max-width: none; gap: 8px; }
+html.embed .box { flex: 1 1 auto; min-height: 0; }
+@media (pointer: coarse) { .wrap input, .wrap select.d4-menu { height: 44px; } .clear { height: 42px; } .list li { padding: 11px 10px; } }
+@container (max-width: 859px) {
+  .controls { grid-template-columns: 1fr 1fr; }
+  .controls .acts { grid-column: auto; }
+  .controls.wide3 { grid-template-columns: 1fr 1fr; }
+}
+@container (max-width: 699px) {
+  .sortfield { display: flex; }
+  .controls { gap: 6px 10px; }
+  .field > label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .wrap input, .wrap select.d4-menu { font-size: 16px; height: 44px; }
+  .clear { height: 42px; }
+  .controls .geo, .controls .find { grid-column: 1 / -1; }
+  .controls .acts { position: absolute; right: 0; bottom: 0; display: none; }
+  .place { font-size: 14px; }
+  .stats { grid-template-columns: 1fr 1.25fr; gap: 4px 16px; padding: 6px 0; }
+  .stats dd { font-size: 16px; }
+  #table { display: none; }
+  .cards { display: block; }
+  .cards li { position: relative; height: var(--rh, 78px); border-bottom: 1px solid var(--d4-grid); padding-top: 4px; cursor: pointer; }
+  .cards li.on { background: var(--d4-accent-subtle); }
+  .cards .top, .cards .sub { display: flex; justify-content: space-between; gap: 10px; white-space: nowrap; line-height: 1.35; }
+  .cards .top b { font-weight: 600; font-size: 15px; line-height: 1.25; }
+  .cards .top strong { font-size: 15px; }
+  .cards .sub { font-size: 13px; color: var(--d4-text-muted); }
+  .cards .bar { position: absolute; inset: 0; height: 100%; } .cards .bar span { display: none; }
+  .cards .bar i { top: auto; bottom: 7px; height: 10px; } .cards .bar .l { bottom: 4px; height: 16px; }
+  .key .full, .place .full, .stats .full { display: none; }
+  .pager .d4-button { min-height: 32px; }
+}
+@container (min-width: 700px) { .resetsmall { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap d4-viz" id="wrap">
+  <header class="page-only">
+    <p class="d4-kicker">What jobs pay in the U.S. and 393 metro areas</p>
+    <p class="caption">Employment, median pay and pay range for 830 occupations, May 2025.</p>
+  </header>
+  <div class="controls" id="controls">
+    <div class="field geo">
+      <label for="geo">Geography</label>
+      <div class="combo" id="combo">
+        <input type="text" id="geo" role="combobox" aria-autocomplete="list" aria-controls="geolist" aria-expanded="false" autocomplete="off" spellcheck="false" placeholder="Type a metro area">
+        <button type="button" class="clear" id="clear" aria-label="Clear the metro area and go back to the United States">✕</button>
+        <ul class="list" id="geolist" role="listbox" aria-label="Areas" hidden></ul>
+      </div>
+    </div>
+    <div class="field find"><label for="find">Occupation</label><input type="search" id="find" autocomplete="off" spellcheck="false" placeholder="Search a job title or SOC code"></div>
+    <div class="field"><label for="group">Major group</label><select class="d4-menu" id="group"></select></div>
+    <div class="field sortfield"><label for="sort">Sort by</label><select class="d4-menu" id="sort"></select></div>
+    <div class="acts"><button type="button" class="d4-button reset">Reset all</button></div>
+  </div>
+  <p class="place" id="place" aria-live="polite">Loading the pay data.</p>
+  <dl class="stats">
+    <div><dt>Jobs shown</dt><dd id="s-n">–</dd></div>
+    <div><dt id="s-emp-l">Workers in these jobs</dt><dd id="s-emp">–</dd></div>
+    <div><dt>Middle job's <span class="full">median </span>pay</dt><dd id="s-mid">–</dd></div>
+    <div><dt id="s-top-l">Highest-paid job shown</dt><dd id="s-top">–</dd></div>
+  </dl>
+  <p class="key"><span><svg width="66" height="14" aria-hidden="true"><path fill="#cfe1f3" d="M0 2h66v10H0z"/><path fill="#6fa5d6" d="M18 2h30v10H18z"/><path fill="#052a4e" d="M30 0h3v14h-3z"/></svg><span class="full">10th to 90th percentile, middle half, median</span><span class="small">10th to 90th percentile. Tap for more.</span></span><span class="full">Select a row for every percentile.</span></p>
+  <div class="box" id="box">
+    <table id="table"><thead><tr>
+      <th class="c-job" scope="col"><button type="button" class="h" data-key="title">Occupation</button><button type="button" class="h" data-key="group">Major group</button></th>
+      <th class="c-emp" scope="col"><button type="button" class="h" data-key="emp">Employment</button></th>
+      <th class="c-hr" scope="col"><button type="button" class="h" data-key="h">Hourly median</button></th>
+      <th class="c-yr" scope="col"><button type="button" class="h" data-key="med">Annual median</button></th>
+      <th scope="col"><button type="button" class="h" data-key="p90">Pay range, a year</button></th>
+    </tr></thead><tbody id="rows"></tbody></table>
+    <ul class="cards" id="cards"></ul>
+    <p class="empty" id="empty" hidden>No jobs match. Try a shorter word, or Reset all.</p>
+    <div class="d4-tooltip" id="tip" role="status" aria-live="polite"></div>
+  </div>
+  <div class="pager">
+    <button type="button" class="d4-button" id="prev">← Previous</button>
+    <span id="where"></span>
+    <button type="button" class="d4-button reset resetsmall">Reset all</button>
+    <button type="button" class="d4-button" id="next">Next →</button>
+  </div>
+  <p class="d4-footer" id="footer">
+    <span>Built by <b>Data 4 The People</b>. Source: BLS. Pay as of May 2025.</span>
+    <button class="d4-disclose" id="notes-btn" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
+  </p>
+  <div class="d4-notes" id="notes" hidden>
+    <p><strong>What this shows.</strong> Bureau of Labor Statistics (BLS) estimates from the Occupational Employment and Wage Statistics (OEWS) survey, May 2025.
+    They cover wage and salary workers. They leave out the self-employed, owners and partners of unincorporated businesses, workers in private homes and unpaid family workers.</p>
+    <p><strong>Pay range.</strong> The bar runs from the 10th to the 90th percentile of yearly pay. One worker in 10 earns less than the 10th percentile, and one in 10 earns more than the 90th.
+    The darker part is the middle half of workers. The line is the median: half earn more and half earn less. The bars use one scale for every place, from $15,000 to $1 million, and the scale is compressed at the high end.</p>
+    <p><strong>* after an hourly median.</strong> BLS publishes only yearly pay for some jobs, such as teachers, coaches and pilots, because they are paid by the year and typically work fewer than 2,080 hours.
+    For these we show yearly pay divided by 2,080 hours. It is our figure, not a BLS figure, and pay per hour worked is likely higher.</p>
+    <p><strong>A dash (—).</strong> BLS did not publish a figure. It is not zero. For a few jobs, such as actors and musicians, BLS publishes only hourly pay, so the yearly columns are blank.</p>
+    <p><strong>$239,200+.</strong> BLS marks some high wages only as "$239,200 a year or more" ($115 an hour or more). The true figure is not given. In a sort these count as the lowest they could be.
+    For the job with the highest pay, we compare only jobs with an exact figure.</p>
+    <p><strong>Workers in these jobs.</strong> This adds the counts BLS published for the jobs shown. Jobs with a hidden count, and jobs BLS does not list for a metro area, are left out, so it can be lower than the area's total.</p>
+    <p><strong>Middle job's median pay.</strong> Jobs shown are lined up by median pay and we take the one in the middle. A job with 50 workers counts as much as a job with 9,000. It is not the median pay of workers.
+    The BLS median for all workers in the area is in the line above the numbers.</p>
+    <p><strong>Small areas.</strong> These are survey estimates. Figures for small jobs in small places can be far from the true value.</p>
+  </div>
+</div>
+<script id="packed" type="text/plain">__PACKED__</script>
+<script>
+const DATA = __DATA__;
+(function () {
+  'use strict';
+  const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+  if (framed) document.documentElement.classList.add('embed');
+  const $ = id => document.getElementById(id), wrap = $('wrap'), box = $('box'), tip = $('tip'), geo = $('geo'), list = $('geolist'), find = $('find');
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), num = v => v.toLocaleString('en-US');
+  const CAP = 239200, TOP = '#', DASH = '<span class="na">—</span>', LO = Math.log(15000), HI = Math.log(1e6), pct = v => Math.max(0, Math.min(100, (Math.log(v) - LO) / (HI - LO) * 100));
+  const known = v => typeof v === 'number', order = v => v === TOP ? CAP : v;
+  const usd = v => v === null ? '—' : v === TOP ? '$' + num(CAP) + '+' : '$' + num(v), hour = v => v === null ? '—' : v === TOP ? '$115.00+' : '$' + (v / 100).toFixed(2);
+  const AREAS = DATA.areas.map(([code, name, n, emp, med]) => ({ code, name, n, emp, med })), NARROW = 700;
+  let start = 0; AREAS.forEach(a => { a.start = start; start += a.n; });
+  const US = AREAS[0], OPTIONS = [US, ...AREAS.slice(1).sort((a, b) => a.name.localeCompare(b.name))];
+  const SORTS = { med: 'Annual median', emp: 'Employment', h: 'Hourly median', p90: '90th percentile', title: 'Occupation', group: 'Major group' }, WORDS = k => k === 'title' || k === 'group';
+  const DEFAULT = { area: US, q: '', group: '', key: 'med', dir: -1, page: 0 }, state = { ...DEFAULT }, ROWS = new Map();
+  let C = null, shown = [], per = 10, open = null;
+
+  /* the packed columns: see pack() in scripts/build.py */
+  async function unpack() {
+    const bin = atob($('packed').textContent.trim()), bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+    const raw = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()), n = DATA.rows, out = {};
+    ['occ', 'status', 'emp', 'p10', 'd25', 'dmed', 'd75', 'd90', 'mean', 'hmed', 'hmean'].forEach((k, i) => {
+      const o = i * 3 * n, a = out[k] = new Int32Array(n); for (let j = 0; j < n; j++) a[j] = raw[o + j] | raw[o + n + j] << 8 | raw[o + 2 * n + j] << 16;
+    });
+    let last = 0; for (let j = 0; j < n; j++) out.occ[j] = last = out.occ[j] >= 1000 ? out.occ[j] - 1000 : last + out.occ[j];
+    C = out;
+  }
+  const zag = n => n & 1 ? -(n + 1) / 2 : n / 2, hourly = a => Math.floor(a * 100 / 2080 + .5);
+  function row(i) {
+    const [code, title, g] = DATA.jobs[C.occ[i]], s = C.status[i], d = { code, title, group: DATA.groups[g], emp: C.emp[i] ? (C.emp[i] - 1) * 10 : null, p: [null, null, null, null, null], mean: null, h: null, hmean: null, est: false };
+    if (s === 0 || s === 4) {
+      let v = C.p10[i]; d.p = [v, v += C.d25[i], v += C.dmed[i], v += C.d75[i], v += C.d90[i]].map(x => x * 10); d.mean = d.p[2] + zag(C.mean[i]) * 10;
+      if (s === 0) { d.h = hourly(d.p[2]) + zag(C.hmed[i]); d.hmean = hourly(d.mean) + zag(C.hmean[i]); }
+    } else if (s === 2) { d.h = C.hmed[i]; d.hmean = C.hmean[i]; }
+    else if (s === 3) { d.p = d.p.map(() => TOP); d.mean = d.h = d.hmean = TOP; }
+    else if (s === 5) { const o = DATA.odd[i]; d.p = o.slice(0, 5); d.mean = o[5]; d.h = o[6]; d.hmean = o[7]; }
+    d.med = d.p[2]; d.p90 = d.p[4];
+    if (d.h === null && known(d.med)) { d.h = hourly(d.med); d.est = true; }
+    d.hourlyOnly = s === 2; return d;
+  }
+  const rowsOf = a => { if (!ROWS.has(a.code)) ROWS.set(a.code, Array.from({ length: a.n }, (_, i) => row(a.start + i))); return ROWS.get(a.code); };
+
+  const label = d => d.p.every(v => v === null) ? (d.hourlyOnly ? 'BLS publishes only hourly pay' : 'No pay published') : d.p.every(v => v === TOP) ? 'Every percentile is $239,200 or more' : `10th percentile ${usd(d.p[0])}, median ${usd(d.med)}, 90th percentile ${usd(d.p90)}`;
+  function bar(d, i) {
+    let inner = DASH; const p = d.p, nums = p.filter(known);
+    if (nums.length) {
+      const [a, b, m, c, z] = p, end = nums[nums.length - 1], i2 = (cls, x, y) => `<i class="${cls}" style="left:${pct(x)}%;width:${pct(y) - pct(x)}%"></i>`;
+      inner = i2('w', a, end) + (z === TOP ? `<i class="o" style="left:${pct(end)}%;right:0"></i>` : '') + (known(b) && known(c) ? i2('m', b, c) : '') + (known(m) ? `<i class="l" style="left:${pct(m)}%"></i>` : '') + `<span class="ends" style="--at:${(pct(a) + (z === TOP ? 100 : pct(end))) / 2}%">${z === TOP ? usd(a) + ' and up' : usd(a) + ' to ' + usd(z)}</span>`;
+    } else if (p[0] === TOP) inner = '<span style="top:10px;font-size:13px">$239,200 or more</span>';
+    else if (d.hourlyOnly) inner = '<span style="top:10px;font-size:13px">Hourly pay only</span>';
+    else inner = '<span style="top:10px;font-size:13px">—</span>';
+    return `<button type="button" class="bar" data-i="${i}" aria-label="${esc(d.title)}: ${label(d)}">${inner}</button>`;
+  }
+  /* shorten a name to the room it has; the readout shows it in full */
+  const pen = document.createElement('canvas').getContext('2d');
+  function cut(text, font, room) {
+    pen.font = font + ' ' + getComputedStyle(wrap).fontFamily; if (pen.measureText(text).width <= room) return text;
+    let n = text.length; while (n > 3 && pen.measureText(text.slice(0, n) + '…').width > room) n--; return text.slice(0, n).replace(/[ ,]+$/, '') + '…';
+  }
+  function two(text, font, room) {         /* at most two lines */
+    pen.font = font + ' ' + getComputedStyle(wrap).fontFamily; const words = text.split(' '); let one = words.shift();
+    while (words.length && pen.measureText(one + ' ' + words[0]).width <= room) one += ' ' + words.shift();
+    return esc(one) + (words.length ? '<br>' + esc(cut(words.join(' '), font, room)) : '');
+  }
+  function name(d, room) {         /* a long title takes the second line, in place of the code and group */
+    const t = cut(d.title, '600 15px', room);
+    return t === d.title ? `<b>${esc(t)}</b><small>${esc(cut(d.code + ' ' + d.group, '400 13px', room))}</small>` : `<b class="two">${two(d.title, '600 15px', room)}</b>`;
+  }
+  const cell = v => v === '—' ? DASH : v;
+
+  function apply(keep) {
+    if (!C) return; hide(); if (!keep) state.page = 0;
+    const all = rowsOf(state.area), q = state.q.trim().toLowerCase(), k = state.key;
+    const inGroup = all.filter(d => !state.group || d.group === state.group);
+    shown = inGroup.filter(d => !q || d.title.toLowerCase().includes(q) || d.code.includes(q));
+    shown.sort((x, y) => {
+      if (WORDS(k)) return x[k].localeCompare(y[k]) * state.dir || x.title.localeCompare(y.title);
+      const low = d => k === 'p90' && d.p90 === TOP ? Math.max(CAP, ...d.p.filter(known)) : order(d[k]), a = low(x), b = low(y); if (a === null || b === null) return (a === null) - (b === null) || x.title.localeCompare(y.title);
+      return (a - b) * state.dir || (x[k] === TOP) - (y[k] === TOP) || x.title.localeCompare(y.title);
+    });
+    const A = state.area, hidden = shown.filter(d => d.emp === null).length, counts = shown.filter(d => d.emp !== null);
+    $('place').innerHTML = `<span class="full"><b>${esc(A.name)}.</b> ${A === US ? 'All 830 jobs are listed.' : `${num(A.n)} of 830 jobs are listed.`} Median yearly pay for all workers:</span><span class="small">${A === US ? 'All 830 jobs' : num(A.n) + ' of 830 jobs'} listed. All-worker median:</span> <b>$${num(A.med)}</b>`;
+    $('s-n').textContent = shown.length === inGroup.length ? num(shown.length) : `${num(shown.length)} of ${num(inGroup.length)}`;
+    $('s-emp').textContent = counts.length ? num(counts.reduce((t, d) => t + d.emp, 0)) : '—';
+    $('s-emp-l').textContent = hidden ? `Workers, ${num(hidden)} ${hidden === 1 ? 'job' : 'jobs'} not counted` : 'Workers in these jobs';
+    const meds = shown.map(d => d.med).filter(v => v !== null).sort((a, b) => order(a) - order(b) || (a === TOP) - (b === TOP));
+    $('s-mid').textContent = meds.length ? usd(meds[Math.floor(meds.length / 2)]) : '—';
+    const best = shown.filter(d => known(d.med)).sort((a, b) => b.med - a.med)[0], tops = shown.filter(d => d.med === TOP).length;
+    $('s-top').dataset.t = best ? best.title : '—'; $('s-top').title = best ? best.title : '';
+    $('s-top-l').textContent = tops ? 'Highest exact figure' : 'Highest-paid job shown';
+    document.querySelectorAll('.h').forEach(b => { if (b.dataset.key === k) b.dataset.dir = state.dir; else delete b.dataset.dir; });
+    document.querySelectorAll('#table th').forEach(th => { const b = th.querySelector('[data-dir]'); if (b) th.setAttribute('aria-sort', state.dir < 0 ? 'descending' : 'ascending'); else th.removeAttribute('aria-sort'); });
+    $('sort').value = k + ':' + state.dir; $('group').value = state.group; if (find.value !== state.q) find.value = state.q;
+    $('combo').classList.toggle('picked', A !== US); $('empty').hidden = shown.length > 0; $('table').style.display = shown.length ? '' : 'none';
+    fit(); save();
+  }
+  function draw() {
+    const pages = Math.max(1, Math.ceil(shown.length / per)); state.page = Math.max(0, Math.min(pages - 1, state.page));
+    const from = state.page * per, part = shown.slice(from, from + per), narrow = wrap.clientWidth - pad() < NARROW, room = narrow ? box.clientWidth - 96 : document.querySelector('.c-job').clientWidth - 12;
+    const hr = d => cell(hour(d.h)) + (d.est ? '<span title="Annual median divided by 2,080 hours">*</span>' : '');
+    $('rows').innerHTML = narrow ? '' : part.map((d, i) => `<tr data-i="${from + i}"><td class="job">${name(d, room)}</td><td>${d.emp === null ? DASH : num(d.emp)}</td><td>${hr(d)}</td><td class="yr">${cell(usd(d.med))}</td><td>${bar(d, from + i)}</td></tr>`).join('');
+    $('cards').innerHTML = !narrow ? '' : part.map((d, i) => `<li data-i="${from + i}"><div class="top"><b>${two(d.title, '600 15px', room)}</b><strong>${cell(usd(d.med))}</strong></div><div class="sub"><span>${d.emp === null ? 'Workers —' : num(d.emp) + ' workers'}</span><span>${d.h === null ? '' : hr(d) + ' an hour'}</span></div>${bar(d, from + i)}</li>`).join('');
+    $('where').textContent = shown.length ? `${num(from + 1)} to ${num(from + part.length)} of ${num(shown.length)}` : '';
+    $('prev').disabled = state.page === 0; $('next').disabled = state.page >= pages - 1;
+  }
+  const pad = () => { const s = getComputedStyle(wrap); return parseFloat(s.paddingLeft) + parseFloat(s.paddingRight); };
+  function fit() {
+    const narrow = wrap.clientWidth - pad() < NARROW, best = $('s-top');
+    best.textContent = ''; best.textContent = cut(best.dataset.t || '–', (narrow ? '700 16px' : '700 19px'), best.clientWidth - 2);
+    const first = state.page * per, was = per;
+    const [least, head] = narrow ? [78, 0] : [46, 41], room = box.clientHeight - head;
+    per = !framed ? 25 : Math.max(1, Math.floor(room / least)); wrap.style.setProperty('--rh', (framed ? Math.min(least + 8, Math.floor(room / per)) : least) + 'px');
+    if (was !== per) state.page = Math.floor(first / per);
+    hide(); if (C) draw();
+  }
+  function save() {
+    if (framed || !history.replaceState) return; const p = new URLSearchParams();
+    if (state.area !== US) p.set('area', state.area.code); if (state.q) p.set('q', state.q); if (state.group) p.set('group', state.group); if (state.key !== 'med' || state.dir !== -1) p.set('sort', state.key + ':' + state.dir);
+    try { history.replaceState(null, '', location.pathname + (p.size ? '?' + p : '')); } catch (e) { /* a file opened from disk */ }
+  }
+
+  /* readout */
+  function show(i, pin) {
+    const d = shown[i]; if (!d) return; const host = document.querySelector(`#rows [data-i="${i}"], #cards [data-i="${i}"]`); if (!host) return;
+    document.querySelectorAll('.box .on:not(.d4-tooltip)').forEach(e => e.classList.remove('on')); host.classList.add('on'); open = { i, pin };
+    const line = (n, v, c) => `<tr class="${c || ''}"><td>${n}</td><td>${v}</td></tr>`;
+    let body = '';
+    if (d.p.some(v => v !== null)) body = `<table>${line('90th percentile', usd(d.p[4]))}${line('75th percentile', usd(d.p[3]))}${line('Median', usd(d.p[2]), 'med')}${line('25th percentile', usd(d.p[1]))}${line('10th percentile', usd(d.p[0]))}${line('Mean', usd(d.mean))}${d.hmean !== null ? line('Mean, hourly', hour(d.hmean)) : ''}</table>`;
+    else body = d.hourlyOnly ? `<table>${line('Median, hourly', hour(d.h), 'med')}${line('Mean, hourly', hour(d.hmean))}</table>` : '';
+    const top = d.p.includes(TOP) ? (d.p.some(known) ? 'BLS gives some of these only as $239,200 or more.' : 'BLS gives these only as $239,200 or more.') : '';
+    const note = d.est ? '* BLS publishes only yearly pay for this job. The hourly median is yearly pay divided by 2,080 hours. ' + top : d.hourlyOnly ? 'BLS publishes only hourly pay for this job.' : !body ? 'BLS did not publish pay for this job here.' : top;
+    tip.innerHTML = `<b>${esc(d.title)}</b><div class="d4-note" style="margin:0 0 4px">${d.code}, ${esc(d.group)}</div>${body}${note ? `<div class="d4-note">${note}</div>` : ''}`;
+    tip.classList.add('on');
+    const b = box.getBoundingClientRect(), r = host.getBoundingClientRect(), W = box.clientWidth, w = tip.offsetWidth, h = tip.offsetHeight, H = framed ? box.clientHeight : box.offsetHeight;
+    const cardMode = host.tagName === 'LI', lo = framed ? 16 - (b.top - wrap.getBoundingClientRect().top) : -200;
+    let T = cardMode ? r.bottom - b.top + 4 : r.top - b.top + r.height / 2 - h / 2; if (cardMode && T + h > H) T = r.top - b.top - h - 4;
+    tip.style.left = Math.max(0, cardMode ? (W - w) / 2 : host.querySelector('.bar').getBoundingClientRect().left - b.left - w - 12) + 'px';
+    tip.style.top = Math.max(lo, Math.min(T, Math.max(lo, H - h))) + 'px';
+  }
+  function hide() { if (!open) return; open = null; tip.classList.remove('on'); document.querySelectorAll('.box .on').forEach(e => e.classList.remove('on')); }
+  const at = e => { const t = e.target.closest && e.target.closest('[data-i]'); return t ? +t.dataset.i : null; };
+  box.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || (open && open.pin)) return; const b = e.target.closest('.bar'); b ? (open && open.i === +b.dataset.i) || show(+b.dataset.i) : hide(); });
+  box.addEventListener('pointerleave', () => { if (open && !open.pin) hide(); });
+  box.addEventListener('click', e => { const i = at(e); if (i === null) return; open && open.pin && open.i === i ? hide() : show(i, true); });
+  box.addEventListener('focusin', e => { if (e.target.matches('.bar') && e.target.matches(':focus-visible')) show(+e.target.dataset.i); });
+  box.addEventListener('focusout', () => { if (open && !open.pin) hide(); });
+  document.addEventListener('pointerdown', e => { if (!e.target.closest('[data-i]')) hide(); if (!e.target.closest('#combo')) closeList(); });
+
+  /* geography box */
+  let options = [], cursor = -1;
+  function openList(q) {
+    const t = q.trim().toLowerCase(); options = OPTIONS.filter(a => !t || a.name.toLowerCase().includes(t)); cursor = -1;
+    list.innerHTML = options.length ? options.map((a, i) => { const n = t ? a.name.toLowerCase().indexOf(t) : -1; return `<li role="option" id="o${i}" data-o="${i}" aria-selected="${a === state.area}">${n < 0 ? esc(a.name) : esc(a.name.slice(0, n)) + '<mark>' + esc(a.name.slice(n, n + t.length)) + '</mark>' + esc(a.name.slice(n + t.length))}</li>`; }).join('') : '<li class="none">No area matches</li>';
+    list.hidden = false; list.scrollTop = 0; geo.setAttribute('aria-expanded', 'true'); geo.removeAttribute('aria-activedescendant');
+    if (!t) { const s = list.querySelector('[aria-selected=true]'); if (s) list.scrollTop = s.offsetTop - 80; }
+  }
+  function closeList() { if (list.hidden) return; list.hidden = true; geo.setAttribute('aria-expanded', 'false'); geo.removeAttribute('aria-activedescendant'); geo.value = state.area.name; }
+  function pick(a) { state.area = a; geo.value = a.name; closeList(); apply(); }
+  function move(i) { const li = list.querySelectorAll('[data-o]'); li.forEach(e => e.classList.remove('at')); cursor = Math.max(0, Math.min(li.length - 1, i)); if (li[cursor]) { li[cursor].classList.add('at'); li[cursor].scrollIntoView({ block: 'nearest' }); geo.setAttribute('aria-activedescendant', 'o' + cursor); } }
+  geo.addEventListener('focus', () => { hide(); geo.select(); openList(''); });
+  geo.addEventListener('click', () => { if (list.hidden) { geo.select(); openList(''); } });
+  geo.addEventListener('input', () => openList(geo.value));
+  geo.addEventListener('blur', closeList);
+  geo.addEventListener('keydown', e => {
+    if (list.hidden) { if (e.key === 'ArrowDown' || e.key === 'Enter') { e.preventDefault(); openList(''); } return; }
+    if (e.key === 'ArrowDown') { e.preventDefault(); move(cursor + 1); } else if (e.key === 'ArrowUp') { e.preventDefault(); move(cursor - 1); }
+    else if (e.key === 'Enter') { e.preventDefault(); const a = options[cursor] || (options.length === 1 ? options[0] : null); if (a) pick(a); }
+    else if (e.key === 'Escape') { e.stopPropagation(); closeList(); }
+  });
+  list.addEventListener('mousedown', e => e.preventDefault());
+  list.addEventListener('click', e => { const o = e.target.closest('[data-o]'); if (o) { pick(options[+o.dataset.o]); geo.blur(); } });
+  $('clear').addEventListener('mousedown', e => e.preventDefault());
+  $('clear').addEventListener('click', () => { pick(US); geo.blur(); });
+
+  /* the other controls */
+  $('group').innerHTML = '<option value="">All major groups</option>' + [...DATA.groups].sort().map(g => `<option>${esc(g)}</option>`).join('');
+  $('sort').innerHTML = Object.entries(SORTS).flatMap(([k, n]) => (WORDS(k) ? [1, -1] : [-1, 1]).map(d => `<option value="${k}:${d}">${n}, ${WORDS(k) ? (d > 0 ? 'A to Z' : 'Z to A') : (d < 0 ? 'high to low' : 'low to high')}</option>`)).join('');
+  find.addEventListener('input', () => { state.q = find.value; apply(); });
+  $('group').addEventListener('change', e => { state.group = e.target.value; apply(); });
+  $('sort').addEventListener('change', e => { const [k, d] = e.target.value.split(':'); state.key = k; state.dir = +d; apply(); });
+  document.querySelectorAll('.h').forEach(b => b.addEventListener('click', () => { const k = b.dataset.key; if (state.key === k) state.dir *= -1; else { state.key = k; state.dir = WORDS(k) ? 1 : -1; } apply(); }));
+  document.querySelectorAll('.reset').forEach(b => b.addEventListener('click', () => { Object.assign(state, DEFAULT); geo.value = US.name; apply(); }));
+  $('prev').addEventListener('click', () => { hide(); state.page--; draw(); }); $('next').addEventListener('click', () => { hide(); state.page++; draw(); });
+  const btn = $('notes-btn'), notes = $('notes');
+  function setNotes(on) { btn.setAttribute('aria-expanded', String(on)); notes.hidden = !on; if (on && framed) { notes.style.setProperty('--d4-notes-bottom', Math.ceil(wrap.getBoundingClientRect().bottom - $('footer').getBoundingClientRect().top + 4) + 'px'); notes.scrollTop = 0; } }
+  btn.addEventListener('click', () => { hide(); setNotes(notes.hidden); });
+  document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!notes.hidden) { setNotes(false); btn.focus(); } else hide(); });
+
+  const q = new URLSearchParams(location.search), [k, d] = (q.get('sort') || '').split(':');
+  state.area = AREAS.find(a => a.code === q.get('area')) || US; state.q = q.get('q') || ''; state.group = DATA.groups.includes(q.get('group')) ? q.get('group') : '';
+  if (SORTS[k]) { state.key = k; state.dir = d === '1' ? 1 : -1; }
+  geo.value = state.area.name;
+  unpack().then(() => { fit(); apply(); let raf = 0, was = ''; const size = () => wrap.clientWidth + 'x' + (framed ? box.clientHeight : 0); was = size();
+    new ResizeObserver(() => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { if (size() !== was) { was = size(); fit(); } }); }).observe(framed ? box : wrap); window.wageLedger = { rowsOf, AREAS, state }; })
+    .catch(() => { $('place').textContent = 'This browser could not open the pay data. Please try a newer version of your browser.'; });
+})();
+</script>
+</body>
+</html>
